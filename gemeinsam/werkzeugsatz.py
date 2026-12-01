@@ -38,13 +38,15 @@ def hillshade(Z, res, az_xy=(-0.5, -0.85), alt_deg=40):
     return (s ** 1.2 * 235 + 10).astype(np.uint8)
 
 
-def oblique_render(Z, X, Y, res, tint, region, elev_deg=40):
+def oblique_render(Z, X, Y, res, tint, region, elev_deg=40, colors=None):
     """Schraegansicht (Blick von vorne-oben) per Horizont-Verfahren je Spalte: Waende werden
-    automatisch gefuellt, keine GPU noetig. region = (x_halb, y_halb) in mm um die Mitte."""
+    automatisch gefuellt, keine GPU noetig. region = (x_halb, y_halb) in mm um die Mitte.
+    colors: optional Farbe je Rasterpunkt (H x W x 3, RGB 0..1) statt einer Einheitsfarbe tint."""
     cols = np.where(np.abs(X[0]) <= region[0])[0]
     rows = np.where(np.abs(Y[:, 0]) <= region[1])[0]
     Zc = Z[rows[0]:rows[-1] + 1, cols[0]:cols[-1] + 1]
     Yc = Y[rows[0]:rows[-1] + 1, cols[0]:cols[-1] + 1]
+    Cc = None if colors is None else colors[rows[0]:rows[-1] + 1, cols[0]:cols[-1] + 1][::-1, :, ::-1] * 255
     gy, gx = np.gradient(Zc, res)
     n = np.dstack([-gx, gy, np.ones_like(Zc)])            # Zeilen laufen in -y
     n /= np.linalg.norm(n, axis=2, keepdims=True)
@@ -63,7 +65,7 @@ def oblique_render(Z, X, Y, res, tint, region, elev_deg=40):
         k = np.searchsorted(R[:, j], ps)                  # erste Zeile, die Pixel p erreicht
         ok = k < R.shape[0]
         col = np.full((Hpx, 3), 255.0)
-        col[ok] = shade[k[ok], j][:, None] * tint
+        col[ok] = shade[k[ok], j][:, None] * (tint if Cc is None else Cc[k[ok], j])
         img[::-1, j] = col.astype(np.uint8)
     return img
 

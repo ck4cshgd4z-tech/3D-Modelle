@@ -57,6 +57,11 @@
 - Schablonen für Rückenteil und Schlüssellasche; Goldakzente des Logos per Heißfolie.
 
 ## Übergabe
+- **IN ARBEIT (01.12.2026):** Neues Projekt `laser-jig-opinel-07` (Gravur-Jig für Opinel N°07 auf
+  dem xTool F1 Ultra). Generator, 3D-Druck-, Laser- und Vorlagendateien sind erzeugt und geprüft
+  (36/36 und 27/27). Noch offen: Regressionstest der anderen Projekte nach der kleinen Änderung in
+  `gemeinsam/werkzeugsatz.oblique_render` (optionaler Parameter `colors`), ANLEITUNG, Statusdateien,
+  Merge nach `main`. Stand liegt nur auf dem Arbeitszweig.
 - **Stand 01.12.2026:** Alle Arbeiten sind fertig und in `main`. Zuletzt kam aus einer anderen
   Sitzung die Regel „Stand laufend sichern“ dazu (CLAUDE.md/AGENTS.md, Hooks in
   `.claude/settings.json`). In dieser Sitzung ist nur diese Statusdatei neu geschrieben, Code und
