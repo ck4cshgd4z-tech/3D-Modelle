@@ -71,3 +71,25 @@
    Logo verfälscht, und die Canva-Version ist älter (DESGN, PKD waagerecht).
 
 **01.12.2026 – Stand laufend sichern:** Übergabe nach jedem Arbeitsschritt; Inhalte für die Komprimierung in CLAUDE.md, Hooks `PreCompact`/`SessionStart` in `.claude/settings.json` (Vorgabe des Betreibers).
+
+## laser-jig-opinel-07 (Stand 1.0.0, 01.12.2026)
+
+1. **Lage über Anschläge statt über eine passgenaue Kontur.** Opinel veröffentlicht nur die
+   Länge, alle anderen Maße sind aus dem Foto geschätzt (±1,5 mm). Die gerade Rückenkante liegt an
+   zwei Auflagepunkten, das Griffende am Endanschlag. Eine Federzunge genau zwischen den
+   Auflagepunkten drückt das Messer an. Das ist statisch bestimmt und hängt nicht von der
+   Griffbreite ab.
+2. **Feder am Griff zwischen den Auflagepunkten, nicht am Ring.** Eine Feder vorn hätte einen
+   Anker vor dem Ring gebraucht (längeres Jig), eine einzelne Feder an einem Ende ist nicht
+   eindeutig. Die Zungenwurzel liegt 3,2 mm außerhalb der Kontur, damit ein um 1,5 mm breiterer
+   Griff den Anker nicht berührt (geprüft). Biegespannung höchstens 21,5 MPa (PLA).
+3. **Ringfreistich 2 mm.** Der Ring kann dicker sein als das Holz. Ohne Freistich würde das
+   Messer kippen und die Fokushöhe streuen.
+4. **Variante LogoUnten als Standard.** So graviert auch Opinel selbst (freie Griffseite).
+   LogoOben ist die gespiegelte Variante, weil die Rückenkante dann auf der anderen Seite liegt.
+5. **CAD mit manifold3d.** Federzungen, Durchbrüche und Taschen sind prismatisch. Echte
+   Booleschen Operationen liefern exakte, kleine und sicher geschlossene Netze. Laserlagen und
+   XCS-Vorlage entstehen aus denselben 2D-Konturen, deshalb passen die Koordinaten überall
+   zusammen.
+6. **`gemeinsam/werkzeugsatz.oblique_render` mit optionalem `colors`.** Das ist abwärtskompatibel
+   (ohne den Parameter unverändert), der Regressionstest der anderen Projekte ist dokumentiert.

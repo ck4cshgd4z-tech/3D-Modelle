@@ -56,6 +56,15 @@ Dieses Repository wird abwechselnd von mehreren KI-Assistenten bearbeitet (Claud
 - Logo erhaben durch Kantenabschrägung in der Matrize (`grooves`). Die Patrize ist ein glattes
   Kissen. Mindeststrich 0,40 mm (0,4-mm-Düse), Verdichtung höchstens 50 % (wird geprüft).
 
+## Projekt `laser-jig-opinel-07` (Gravur-Jig)
+- Prismatische Teile, darum CAD-Volumen mit `manifold3d` (`generator/jig.py`), kein Höhenfeld.
+  Für Export und Netzbericht wird `gemeinsam/mesh.py` mitbenutzt.
+- Messermaße in `generator/messer.py` sind aus dem Foto geschätzt (±1,5 mm), nur die Länge
+  100 mm ist eine Herstellerangabe. Die Lage bestimmen Rückenkante (2 Auflagepunkte) und
+  Griffende, eine Federzunge gleicht die Breite aus. Toleranzprüfung ±1,5 mm muss bestehen.
+- Varianten `LogoUnten` (Standard: Gravur der freien Seite) und `LogoOben` (gespiegelt). 3D-Druck,
+  Laserlagen und XCS-Vorlage teilen dieselben Koordinaten.
+
 ## Stand sichern und Komprimierung (Regel des Betreibers, 01.12.2026)
 - **Laufend sichern:** Nach jedem abgeschlossenen Arbeitsschritt und jeder wichtigen Entscheidung sofort die „Übergabe“ in `PROJEKTSTATUS.md` aktualisieren, committen und hochladen – nicht erst am Ende einer Sitzung und nicht erst vor einer Komprimierung, denn die kommt ohne Vorwarnung.
 - **Beim Zusammenfassen (Komprimierung) erhalten:** Auftrag des Betreibers im Wortlaut, erledigte und offene Schritte, Entscheidungen mit Begründung, geänderte Dateien und Arbeitszweig, noch nicht gesicherte Änderungen, Testergebnisse, nächster Schritt.

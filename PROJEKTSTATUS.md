@@ -9,7 +9,8 @@
 |---|---|---|
 | `leder-praegung-auto` (Muscle-Car-Patch) | 1.1.0 | fertig, alle Prüfungen bestanden, Druck-/Prägetest beim Nutzer offen |
 | `logo-anhaenger-popko` (Popko-Logo + PKD-Emblem) | 1.0.0 | fertig, alle Prüfungen bestanden, Druck-/Prägetest beim Nutzer offen |
-| `gemeinsam/` (Werkzeugbau-Bibliothek) | – | von beiden Projekten genutzt |
+| `laser-jig-opinel-07` (Gravur-Jig für xTool F1 Ultra) | 1.0.0 | fertig, alle Prüfungen bestanden, Probedruck/Gravurtest beim Nutzer offen |
+| `gemeinsam/` (Werkzeugbau-Bibliothek) | – | Prägeprojekte nutzen alles, das Jig nur `mesh.py`/Vorschau |
 
 ## gemeinsam/ – Werkzeugbau-Bibliothek (seit 15.11.2026)
 - `dies.py` (Matrize/Patrize als Höhenfelder, Stifte, Sacklöcher, Anschläge, Beschriftung),
@@ -44,6 +45,22 @@
   Die Patrize ist ein glattes Kissen. Je Form 1 Matrize und 3 Patrizen (1,2 / 1,6 / 2,0 mm).
 - Prüfungen: `generate.py` 28/28 (Logo) und 26/26 (Emblem), `check.py` 35/35 je Form.
 
+## laser-jig-opinel-07 – Gravur-Jig Opinel N°07 · Version 1.0.0 (01.12.2026)
+
+### Umgesetzt
+- Messermodell aus dem Nutzerfoto: Länge 100 mm (Hersteller), Ring Ø 14,1 × 18,5 mm,
+  Griffbreite 16,3 → 22,4 mm, Dicke 14,5–16,5 mm (Schätzung, ±1,5 mm).
+- Jig mit 3 Plätzen, 111,4 × 121,8 × 15 mm. Rückenanschlag mit 2 Auflagepunkten, Endanschlag,
+  Federzunge (print-in-place), Ringfreistich 2 mm, Griffmulden, Passkreuze, Beschriftung.
+- Ausgaben: 3D-Druck (3 Plätze und 1-Platz-Probestück, je LogoUnten/LogoOben), Laserschnitt-Lagen
+  (SVG, 3-mm-Platten), Gravurvorlage für xTool Creative Space (SVG mit Gravurfeldern 60 × 8 mm).
+- Prüfungen: `generate.py` 36/36 (Kollision, Toleranz ±1,5 mm, Federweg und -spannung, Höhen,
+  Arbeitsfeld), `check.py` 27/27.
+
+### Offen
+- Probedruck und Gravurtest. Messschieber-Werte des Nutzers (Länge, Breite am Ende, Dicke, Ring)
+  fehlen noch. Damit `generator/messer.py` aktualisieren und neu erzeugen.
+
 ## Offen / nur beim Nutzer prüfbar
 - Probedruck auf der Bambu Lab P2S und Prägetest mit echtem Leder für alle drei Formen (Auto,
   Gesamtlogo, Emblem). Rückmeldung des Nutzers steht noch aus.
@@ -57,11 +74,10 @@
 - Schablonen für Rückenteil und Schlüssellasche; Goldakzente des Logos per Heißfolie.
 
 ## Übergabe
-- **IN ARBEIT (01.12.2026):** Neues Projekt `laser-jig-opinel-07` (Gravur-Jig für Opinel N°07 auf
-  dem xTool F1 Ultra). Generator, 3D-Druck-, Laser- und Vorlagendateien sind erzeugt und geprüft
-  (36/36 und 27/27). Noch offen: Regressionstest der anderen Projekte nach der kleinen Änderung in
-  `gemeinsam/werkzeugsatz.oblique_render` (optionaler Parameter `colors`), ANLEITUNG, Statusdateien,
-  Merge nach `main`. Stand liegt nur auf dem Arbeitszweig.
+- **IN ARBEIT (01.12.2026):** Projekt `laser-jig-opinel-07` ist fertig und geprüft (36/36, 27/27),
+  Anleitung und Doku sind geschrieben. Regressionstest nach der Änderung an
+  `gemeinsam/werkzeugsatz.oblique_render`: Auto-Projekt identisch (Geometrie 0,0 mm, Vorschauen
+  pixelgleich, 23/23). Das Logo-Projekt läuft noch. Danach Merge nach `main`.
 - **Stand 01.12.2026:** Alle Arbeiten sind fertig und in `main`. Zuletzt kam aus einer anderen
   Sitzung die Regel „Stand laufend sichern“ dazu (CLAUDE.md/AGENTS.md, Hooks in
   `.claude/settings.json`). In dieser Sitzung ist nur diese Statusdatei neu geschrieben, Code und
