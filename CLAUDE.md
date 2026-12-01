@@ -55,3 +55,9 @@ Dieses Repository wird abwechselnd von mehreren KI-Assistenten bearbeitet (Claud
   weil sie zu klein wären) und `emblem` (PKD im Kreis, Ø 45 mm, höchstens 50 mm laut Nutzer).
 - Logo erhaben durch Kantenabschrägung in der Matrize (`grooves`). Die Patrize ist ein glattes
   Kissen. Mindeststrich 0,40 mm (0,4-mm-Düse), Verdichtung höchstens 50 % (wird geprüft).
+
+## Stand sichern und Komprimierung (Regel des Betreibers, 01.12.2026)
+- **Laufend sichern:** Nach jedem abgeschlossenen Arbeitsschritt und jeder wichtigen Entscheidung sofort die „Übergabe“ in `PROJEKTSTATUS.md` aktualisieren, committen und hochladen – nicht erst am Ende einer Sitzung und nicht erst vor einer Komprimierung, denn die kommt ohne Vorwarnung.
+- **Beim Zusammenfassen (Komprimierung) erhalten:** Auftrag des Betreibers im Wortlaut, erledigte und offene Schritte, Entscheidungen mit Begründung, geänderte Dateien und Arbeitszweig, noch nicht gesicherte Änderungen, Testergebnisse, nächster Schritt.
+- **Nach einer Komprimierung:** zuerst `PROJEKTSTATUS.md` und `git status` lesen, nicht gesicherte Änderungen sichern, dann weiterarbeiten.
+- **Automatik in Claude Code:** `.claude/settings.json` gibt diese Punkte vor der Komprimierung (Hook `PreCompact`) und danach (Hook `SessionStart`, Auslöser `compact`) aus.

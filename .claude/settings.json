@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo Beim Zusammenfassen unbedingt erhalten: Auftrag des Betreibers im Wortlaut, erledigte und offene Schritte, Entscheidungen mit Begruendung, geaenderte Dateien und Arbeitszweig, noch nicht gesicherte Aenderungen, Testergebnisse und naechster Schritt. Nach dem Zusammenfassen zuerst die Statusdatei laut CLAUDE.md lesen."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo Die Sitzung wurde gerade zusammengefasst. Zuerst die Statusdatei laut CLAUDE.md und git status lesen, nicht gesicherte Aenderungen sichern und die Uebergabe aktualisieren, erst dann weiterarbeiten."
+          }
+        ]
+      }
+    ]
+  }
+}

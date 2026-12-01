@@ -69,3 +69,5 @@
    50 % (49 %).
 5. **Vorlage als Pfad-SVG.** Die Schrift „abnes“ ist nicht verfügbar. Eine Ersatzschrift hätte das
    Logo verfälscht, und die Canva-Version ist älter (DESGN, PKD waagerecht).
+
+**01.12.2026 – Stand laufend sichern:** Übergabe nach jedem Arbeitsschritt; Inhalte für die Komprimierung in CLAUDE.md, Hooks `PreCompact`/`SessionStart` in `.claude/settings.json` (Vorgabe des Betreibers).
