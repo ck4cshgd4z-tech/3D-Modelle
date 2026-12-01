@@ -74,24 +74,28 @@
 - Schablonen für Rückenteil und Schlüssellasche; Goldakzente des Logos per Heißfolie.
 
 ## Übergabe
-- **IN ARBEIT (01.12.2026):** Projekt `laser-jig-opinel-07` ist fertig und geprüft (36/36, 27/27),
-  Anleitung und Doku sind geschrieben. Regressionstest nach der Änderung an
-  `gemeinsam/werkzeugsatz.oblique_render`: Auto-Projekt identisch (Geometrie 0,0 mm, Vorschauen
-  pixelgleich, 23/23). Das Logo-Projekt läuft noch. Danach Merge nach `main`.
-- **Stand 01.12.2026:** Alle Arbeiten sind fertig und in `main`. Zuletzt kam aus einer anderen
-  Sitzung die Regel „Stand laufend sichern“ dazu (CLAUDE.md/AGENTS.md, Hooks in
-  `.claude/settings.json`). In dieser Sitzung ist nur diese Statusdatei neu geschrieben, Code und
-  Druckdateien sind unverändert.
-- **Für den Nutzer:** Gewünschte Formen drucken (Einstellungen in der jeweiligen `ANLEITUNG.md`),
-  an einem Reststück testen und das Ergebnis zurückmelden. STL-Dateien liegen in den
-  übergebenen ZIPs (`Lederpraegung_MuscleCar_v1.1.zip`, `Popko_Logo_Praegung_v1.0.zip`) oder
-  entstehen neu über die Generatoren.
-- **Für den nächsten Assistenten:** Zuerst `CLAUDE.md` lesen, dann `git fetch` und `git pull`.
-  Druckdateien nur über die Generatoren erzeugen, danach das jeweilige `generator/check.py`
-  ausführen. Beides muss mit Exit-Code 0 enden. Änderungen an `gemeinsam/` betreffen beide
-  Projekte: beide neu erzeugen und die Geometrie mit dem letzten Stand vergleichen. Eine reine
-  Neuerzeugung ändert die 3MF-Bytes (zufällige IDs), ohne dass sich die Geometrie ändert, solche
-  Dateien nicht unnötig committen. Nach jedem Arbeitsschritt diese Übergabe aktualisieren und
-  nach `main` hochladen (der Nutzer hat das dauerhaft freigegeben).
+- **Stand 01.12.2026:** Neues Projekt `laser-jig-opinel-07` v1.0.0 ist fertig, geprüft (36/36 und
+  27/27) und in `main`. `gemeinsam/werkzeugsatz.oblique_render` hat den optionalen Parameter
+  `colors` bekommen. Regressionstest: Auto-, Logo- und Emblem-Werkzeuge sind geometrisch identisch
+  (Raycast 0,0 mm, gleiche Volumina), alle Vorschauen pixelgleich, 23/23, 28/28 und 26/26
+  Prüfungen. Die Repo-Dateien dieser Projekte sind deshalb unverändert geblieben.
+- **Für den Nutzer:**
+  - **Opinel-Jig:** Probestück (1 Platz) drucken und testen. Dann mit dem Messschieber messen
+    (Länge, Griffbreite am Ende, Dicke, Ring) und die Werte zurückmelden. Anleitung:
+    `laser-jig-opinel-07/ANLEITUNG.md`.
+  - **Prägewerkzeuge:** Druck- und Prägetest stehen noch aus.
+  - **Übergabe-ZIPs:** `Opinel07_Gravur_Jig_v1.0.zip`, `Popko_Logo_Praegung_v1.0.zip`,
+    `Lederpraegung_MuscleCar_v1.1.zip`.
+- **Für den nächsten Assistenten:**
+  - Zuerst `CLAUDE.md` lesen, dann `git fetch` und `git pull`.
+  - Druckdateien nur über die Generatoren erzeugen, danach das jeweilige `generator/check.py`
+    ausführen. Beides muss mit Exit-Code 0 enden.
+  - Änderungen an `gemeinsam/` betreffen alle Projekte: neu erzeugen (am besten in einen
+    Testordner mit `--ausgabe`) und Geometrie und Vorschauen mit dem Repo-Stand vergleichen.
+  - Eine reine Neuerzeugung ändert die 3MF-Bytes (zufällige IDs), solche Dateien nicht unnötig
+    committen.
+  - Nach jedem Arbeitsschritt diese Übergabe aktualisieren, committen und hochladen. Fertiges
+    nach `main` (dauerhaft freigegeben).
 - **Umgebung:** Python 3.13, Pakete in `requirements.txt` (OpenCV mit contrib-Modulen,
-  svgelements). Laufzeit: Auto etwa 2 Minuten, Logo beide Formen etwa 5 Minuten.
+  svgelements, manifold3d). Laufzeit: Auto etwa 2 Minuten, Logo etwa 5 Minuten, Jig unter
+  1 Minute.
