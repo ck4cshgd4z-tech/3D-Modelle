@@ -1,133 +1,145 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "plaetze": 3,
   "messer": {
-    "laenge": 100.0,
-    "ring_d": 14.1,
-    "ring_l": 18.5,
-    "ring_rueckenabstand": 0.7,
-    "profil": [
+    "laenge": 100.1,
+    "ring": [
       [
-        18.5,
+        0.0,
+        6.5,
+        15.3
+      ],
+      [
+        6.5,
+        11.6,
+        16.7
+      ],
+      [
+        11.6,
+        19.1,
+        16.3
+      ]
+    ],
+    "breite_profil": [
+      [
+        19.1,
         16.3
       ],
       [
         30.0,
-        16.8
+        19.15
       ],
       [
-        45.0,
+        50.0,
+        18.1
+      ],
+      [
+        70.0,
         17.5
       ],
       [
-        60.0,
-        18.5
+        92.0,
+        23.3
       ],
       [
-        75.0,
-        19.5
-      ],
-      [
-        85.0,
-        20.6
-      ],
-      [
-        90.0,
-        21.2
-      ],
-      [
-        95.0,
-        22.1
-      ],
-      [
-        98.0,
-        22.4
+        97.1,
+        25.3
       ]
     ],
-    "end_radius_ruecken": 2.0,
-    "end_radius_schneide": 4.0,
-    "dicke_vorn": 14.5,
-    "dicke_hinten": 16.5,
-    "klingenspitze_x": 89.0
+    "hoehe_profil": [
+      [
+        19.1,
+        16.3
+      ],
+      [
+        30.0,
+        19.15
+      ],
+      [
+        50.0,
+        18.8
+      ],
+      [
+        70.0,
+        16.9
+      ],
+      [
+        92.0,
+        17.6
+      ],
+      [
+        97.1,
+        17.6
+      ]
+    ],
+    "fase": 3.0,
+    "schlitz": 1.8,
+    "zugabe": 0.0
   },
-  "feder": {
-    "kontakt_x": 57.0,
-    "nocken_scheitel_y": 16.5,
-    "zunge_innen_y": 20.377,
-    "laenge_wirksam": 31.23
+  "spiel": {
+    "laengsspiel": [
+      0.2,
+      0.0
+    ],
+    "querspiel": [
+      0.4,
+      0.4
+    ],
+    "drehspiel_ruecken_grad": 3.0,
+    "fokus_mm": [
+      21.42,
+      22.55
+    ]
   },
+  "jig_mm": [
+    96.3,
+    119.9,
+    11.97
+  ],
   "parameter": {
     "plaetze": 3,
     "seite": "logo_unten",
+    "luft": 0.4,
     "boden": 3.0,
-    "wand_hoehe": 10.0,
-    "wand": 4.0,
-    "pad": 0.8,
-    "pad_ruecken": [
-      [
-        26.0,
-        34.0
-      ],
-      [
-        80.0,
-        88.0
-      ]
-    ],
-    "pad_ende": [
-      6.0,
-      14.0
-    ],
-    "tasche_vorn": 4.0,
-    "tasche_breite": 31.0,
-    "ring_freistich": 2.0,
-    "mulde": [
-      38.0,
-      56.0
-    ],
-    "feder_x": 57.0,
-    "feder_spitze": 52.0,
-    "feder_wurzel": 88.0,
-    "feder_luft": 1.8,
-    "feder_luft_wurzel": 3.2,
-    "feder_vorspannung": 1.8,
-    "feder_dicke": 1.2,
-    "feder_nocken_r": 2.5,
-    "feder_spalt": 0.6,
-    "feder_hub_reserve": 4.0,
+    "rand_unter_achse": 1.0,
+    "steg": 4.0,
+    "rand": 5.0,
+    "vorn": 5.0,
     "rand_unten": 9.0,
-    "federn": true,
+    "mulde_r": 7.0,
+    "mulde_x": 45.0,
     "kreuz_tiefe": 0.4
   },
   "dateien": [
     "3d-druck/Opinel07_Jig_3x_LogoUnten.stl",
     "3d-druck/Opinel07_Jig_3x_LogoUnten.3mf",
-    "laser/Opinel07_Jig_3x_LogoUnten_Lage0_Grundplatte_1x.svg",
-    "laser/Opinel07_Jig_3x_LogoUnten_Lage1-3_Rahmen_3x.svg",
+    "laser/Opinel07_Jig_3x_LogoUnten_Lage1von4.svg",
+    "laser/Opinel07_Jig_3x_LogoUnten_Lage2von4.svg",
+    "laser/Opinel07_Jig_3x_LogoUnten_Lage3von4.svg",
+    "laser/Opinel07_Jig_3x_LogoUnten_Lage4von4.svg",
     "xcs-vorlage/Opinel07_Gravurvorlage_3x_LogoUnten.svg",
     "3d-druck/Opinel07_Jig_1x_LogoUnten_Probe.stl",
     "3d-druck/Opinel07_Jig_1x_LogoUnten_Probe.3mf",
     "3d-druck/Opinel07_Jig_3x_LogoOben.stl",
     "3d-druck/Opinel07_Jig_3x_LogoOben.3mf",
-    "laser/Opinel07_Jig_3x_LogoOben_Lage0_Grundplatte_1x.svg",
-    "laser/Opinel07_Jig_3x_LogoOben_Lage1-3_Rahmen_3x.svg",
+    "laser/Opinel07_Jig_3x_LogoOben_Lage1von4.svg",
+    "laser/Opinel07_Jig_3x_LogoOben_Lage2von4.svg",
+    "laser/Opinel07_Jig_3x_LogoOben_Lage3von4.svg",
+    "laser/Opinel07_Jig_3x_LogoOben_Lage4von4.svg",
     "xcs-vorlage/Opinel07_Gravurvorlage_3x_LogoOben.svg",
     "3d-druck/Opinel07_Jig_1x_LogoOben_Probe.stl",
     "3d-druck/Opinel07_Jig_1x_LogoOben_Probe.3mf"
-  ],
-  "fokushoehe_mm": [
-    17.5,
-    19.5
   ],
   "pruefungen": [
     {
       "name": "Netz Opinel07_Jig_3x_LogoUnten: wasserdicht/mannigfaltig",
       "ok": true,
       "detail": {
-        "faces": 5584,
+        "faces": 11934,
         "watertight": true,
         "winding_consistent": true,
         "volume_ok": true,
-        "volume_cm3": 73.48,
+        "volume_cm3": 100.89,
         "bounds": [
           [
             0.0,
@@ -135,9 +147,9 @@
             0.0
           ],
           [
-            111.4,
-            121.8,
-            15.0
+            96.3,
+            119.9,
+            11.975
           ]
         ]
       }
@@ -147,9 +159,9 @@
       "ok": true,
       "detail": {
         "jig_mm": [
-          111.4,
-          121.8,
-          15.0
+          96.3,
+          119.9,
+          11.97
         ]
       }
     },
@@ -158,9 +170,9 @@
       "ok": true,
       "detail": {
         "jig_mm": [
-          111.4,
-          121.8,
-          15.0
+          96.3,
+          119.9,
+          11.97
         ]
       }
     },
@@ -172,112 +184,94 @@
       }
     },
     {
-      "name": "[LogoUnten] Platz 1: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoUnten] Platz 1: Messer (Messwerte) liegt ohne Kollision im Nest",
+      "ok": true,
+      "detail": {
+        "ueberschneidung_mm3": -0.0
+      }
+    },
+    {
+      "name": "[LogoUnten] Platz 2: Messer (Messwerte) liegt ohne Kollision im Nest",
       "ok": true,
       "detail": {
         "ueberschneidung_mm3": 0.0
       }
     },
     {
-      "name": "[LogoUnten] Platz 2: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoUnten] Platz 3: Messer (Messwerte) liegt ohne Kollision im Nest",
+      "ok": true,
+      "detail": {
+        "ueberschneidung_mm3": -0.0
+      }
+    },
+    {
+      "name": "[LogoUnten] Streuung Holz: ein um 0.30 mm (radial) dickeres Messer passt noch",
       "ok": true,
       "detail": {
         "ueberschneidung_mm3": 0.0
       }
     },
     {
-      "name": "[LogoUnten] Platz 3: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoUnten] Laengsspiel <= 0,5 mm (Taille und Griffende halten das Messer)",
       "ok": true,
       "detail": {
-        "ueberschneidung_mm3": 0.0
+        "plus_mm": 0.2,
+        "minus_mm": 0.0
       }
     },
     {
-      "name": "[LogoUnten] Feder bei Griffbreite -1.5 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoUnten] Querspiel <= 2 x Luft",
       "ok": true,
       "detail": {
-        "federweg_mm": 0.3,
-        "spannung_mpa": 1.9,
-        "kraft_n": 0.22
+        "plus_mm": 0.4,
+        "minus_mm": 0.4
       }
     },
     {
-      "name": "[LogoUnten] Feder bei Griffbreite +0.0 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoUnten] Verdrehen zur Rueckenseite <= 5° (Schlitz bleibt waagerecht)",
       "ok": true,
       "detail": {
-        "federweg_mm": 1.8,
-        "spannung_mpa": 11.6,
-        "kraft_n": 1.34
+        "grad": 3.0
       }
     },
     {
-      "name": "[LogoUnten] Feder bei Griffbreite +1.5 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoUnten] Fokushoehe im Gravurfeld schwankt <= 1,5 mm",
       "ok": true,
       "detail": {
-        "federweg_mm": 3.3,
-        "spannung_mpa": 21.3,
-        "kraft_n": 2.46
+        "min_mm": 21.42,
+        "max_mm": 22.55
       }
     },
     {
-      "name": "[LogoUnten] Zunge und Anker beruehren das Messer nur am Nocken (Griff +1,5 mm breiter)",
+      "name": "[LogoUnten] Griff ragt >= 6 mm ueber die Oberkante (greifbar, Laser frei)",
       "ok": true,
       "detail": {
-        "ueberschneidung_mm2": 0.0
+        "ueberstand_mm": 9.15
       }
     },
     {
-      "name": "[LogoUnten] Federweg frei bis zur Wand (+0,5 mm Reserve)",
+      "name": "[LogoUnten] Nestrand unter der Klingenebene (keine Hinterschneidung)",
       "ok": true,
       "detail": {
-        "freiraum_mm": 6.12
+        "rand_unter_achse_mm": 1.0
       }
     },
     {
-      "name": "[LogoUnten] Durchbruch unter der Zunge reicht fuer den Federweg",
+      "name": "[LogoUnten] Bodendicke unter dem Nest >= 2,5 mm",
       "ok": true,
       "detail": {
-        "hubreserve_mm": 4.0
-      }
-    },
-    {
-      "name": "[LogoUnten] Druckspalt Feder <-> Platte >= 0,5 mm (print-in-place)",
-      "ok": true,
-      "detail": {
-        "spalt_mm": 0.6
-      }
-    },
-    {
-      "name": "[LogoUnten] Rueckenanschlag reicht ueber die breiteste Stelle (Dicke bis +1,5 mm)",
-      "ok": true,
-      "detail": {
-        "oberkante_mm": 13.0,
-        "benoetigt_mm": 12.5
-      }
-    },
-    {
-      "name": "[LogoUnten] Griffoberseite ragt >= 2 mm ueber den Rahmen (Laser frei, gut greifbar)",
-      "ok": true,
-      "detail": {
-        "ueberstand_mm": 3.0
-      }
-    },
-    {
-      "name": "[LogoUnten] Laengenreserve fuer laengere Messer >= 3 mm",
-      "ok": true,
-      "detail": {
-        "reserve_mm": 4.0
+        "boden_mm": 3.0
       }
     },
     {
       "name": "Netz Opinel07_Jig_1x_LogoUnten_Probe: wasserdicht/mannigfaltig",
       "ok": true,
       "detail": {
-        "faces": 2252,
+        "faces": 4046,
         "watertight": true,
         "winding_consistent": true,
         "volume_ok": true,
-        "volume_cm3": 28.71,
+        "volume_cm3": 39.37,
         "bounds": [
           [
             0.0,
@@ -285,9 +279,9 @@
             0.0
           ],
           [
-            39.8,
-            121.8,
-            15.0
+            36.1,
+            119.9,
+            11.975
           ]
         ]
       }
@@ -296,11 +290,11 @@
       "name": "Netz Opinel07_Jig_3x_LogoOben: wasserdicht/mannigfaltig",
       "ok": true,
       "detail": {
-        "faces": 5720,
+        "faces": 12070,
         "watertight": true,
         "winding_consistent": true,
         "volume_ok": true,
-        "volume_cm3": 73.48,
+        "volume_cm3": 100.89,
         "bounds": [
           [
             0.0,
@@ -308,9 +302,9 @@
             0.0
           ],
           [
-            111.4,
-            121.8,
-            15.0
+            96.3,
+            119.9,
+            11.975
           ]
         ]
       }
@@ -320,9 +314,9 @@
       "ok": true,
       "detail": {
         "jig_mm": [
-          111.4,
-          121.8,
-          15.0
+          96.3,
+          119.9,
+          11.97
         ]
       }
     },
@@ -331,9 +325,9 @@
       "ok": true,
       "detail": {
         "jig_mm": [
-          111.4,
-          121.8,
-          15.0
+          96.3,
+          119.9,
+          11.97
         ]
       }
     },
@@ -345,112 +339,94 @@
       }
     },
     {
-      "name": "[LogoOben] Platz 1: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoOben] Platz 1: Messer (Messwerte) liegt ohne Kollision im Nest",
+      "ok": true,
+      "detail": {
+        "ueberschneidung_mm3": -0.0
+      }
+    },
+    {
+      "name": "[LogoOben] Platz 2: Messer (Messwerte) liegt ohne Kollision im Nest",
       "ok": true,
       "detail": {
         "ueberschneidung_mm3": 0.0
       }
     },
     {
-      "name": "[LogoOben] Platz 2: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoOben] Platz 3: Messer (Messwerte) liegt ohne Kollision im Nest",
+      "ok": true,
+      "detail": {
+        "ueberschneidung_mm3": -0.0
+      }
+    },
+    {
+      "name": "[LogoOben] Streuung Holz: ein um 0.30 mm (radial) dickeres Messer passt noch",
       "ok": true,
       "detail": {
         "ueberschneidung_mm3": 0.0
       }
     },
     {
-      "name": "[LogoOben] Platz 3: Messer passt ohne Kollision (Ruecken/Ende auf Anschlag)",
+      "name": "[LogoOben] Laengsspiel <= 0,5 mm (Taille und Griffende halten das Messer)",
       "ok": true,
       "detail": {
-        "ueberschneidung_mm3": 0.0
+        "plus_mm": 0.2,
+        "minus_mm": 0.0
       }
     },
     {
-      "name": "[LogoOben] Feder bei Griffbreite -1.5 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoOben] Querspiel <= 2 x Luft",
       "ok": true,
       "detail": {
-        "federweg_mm": 0.3,
-        "spannung_mpa": 1.9,
-        "kraft_n": 0.22
+        "plus_mm": 0.4,
+        "minus_mm": 0.4
       }
     },
     {
-      "name": "[LogoOben] Feder bei Griffbreite +0.0 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoOben] Verdrehen zur Rueckenseite <= 5° (Schlitz bleibt waagerecht)",
       "ok": true,
       "detail": {
-        "federweg_mm": 1.8,
-        "spannung_mpa": 11.6,
-        "kraft_n": 1.34
+        "grad": 3.0
       }
     },
     {
-      "name": "[LogoOben] Feder bei Griffbreite +1.5 mm: greift (>= 0,2 mm) und Spannung <= 25 MPa",
+      "name": "[LogoOben] Fokushoehe im Gravurfeld schwankt <= 1,5 mm",
       "ok": true,
       "detail": {
-        "federweg_mm": 3.3,
-        "spannung_mpa": 21.3,
-        "kraft_n": 2.46
+        "min_mm": 21.42,
+        "max_mm": 22.55
       }
     },
     {
-      "name": "[LogoOben] Zunge und Anker beruehren das Messer nur am Nocken (Griff +1,5 mm breiter)",
+      "name": "[LogoOben] Griff ragt >= 6 mm ueber die Oberkante (greifbar, Laser frei)",
       "ok": true,
       "detail": {
-        "ueberschneidung_mm2": 0.0
+        "ueberstand_mm": 9.15
       }
     },
     {
-      "name": "[LogoOben] Federweg frei bis zur Wand (+0,5 mm Reserve)",
+      "name": "[LogoOben] Nestrand unter der Klingenebene (keine Hinterschneidung)",
       "ok": true,
       "detail": {
-        "freiraum_mm": 6.12
+        "rand_unter_achse_mm": 1.0
       }
     },
     {
-      "name": "[LogoOben] Durchbruch unter der Zunge reicht fuer den Federweg",
+      "name": "[LogoOben] Bodendicke unter dem Nest >= 2,5 mm",
       "ok": true,
       "detail": {
-        "hubreserve_mm": 4.0
-      }
-    },
-    {
-      "name": "[LogoOben] Druckspalt Feder <-> Platte >= 0,5 mm (print-in-place)",
-      "ok": true,
-      "detail": {
-        "spalt_mm": 0.6
-      }
-    },
-    {
-      "name": "[LogoOben] Rueckenanschlag reicht ueber die breiteste Stelle (Dicke bis +1,5 mm)",
-      "ok": true,
-      "detail": {
-        "oberkante_mm": 13.0,
-        "benoetigt_mm": 12.5
-      }
-    },
-    {
-      "name": "[LogoOben] Griffoberseite ragt >= 2 mm ueber den Rahmen (Laser frei, gut greifbar)",
-      "ok": true,
-      "detail": {
-        "ueberstand_mm": 3.0
-      }
-    },
-    {
-      "name": "[LogoOben] Laengenreserve fuer laengere Messer >= 3 mm",
-      "ok": true,
-      "detail": {
-        "reserve_mm": 4.0
+        "boden_mm": 3.0
       }
     },
     {
       "name": "Netz Opinel07_Jig_1x_LogoOben_Probe: wasserdicht/mannigfaltig",
       "ok": true,
       "detail": {
-        "faces": 2556,
+        "faces": 4362,
         "watertight": true,
         "winding_consistent": true,
         "volume_ok": true,
-        "volume_cm3": 28.71,
+        "volume_cm3": 39.37,
         "bounds": [
           [
             0.0,
@@ -458,9 +434,9 @@
             0.0
           ],
           [
-            39.8,
-            121.8,
-            15.0
+            36.1,
+            119.9,
+            11.975
           ]
         ]
       }

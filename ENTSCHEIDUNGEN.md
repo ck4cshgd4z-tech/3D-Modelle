@@ -93,3 +93,9 @@
    zusammen.
 6. **`gemeinsam/werkzeugsatz.oblique_render` mit optionalem `colors`.** Das ist abwärtskompatibel
    (ohne den Parameter unverändert), der Regressionstest der anderen Projekte ist dokumentiert.
+7. **v2 (03.12.2026): Nest statt Anschlag und Feder.** Die Messwerte zeigen, dass der Griff bei
+   30 mm kreisrund ist (19,15 × 19,15) und das Messer lose auf dem Tisch um etwa 35° rollt. Die
+   Klinge muss aber waagerecht liegen. Ein Nest aus der unteren Griffhälfte mit 0,4 mm Luft hält
+   Drehlage (≤ 3°), Länge (0,2 mm) und Seite (±0,4 mm) ohne bewegliche Teile. Der Nestrand liegt
+   1 mm unter der Klingenebene, damit es keine Hinterschneidung gibt. Laserversion: 4 Lagen
+   Treppen-Näherung, jede Lage geschnitten an ihrer Oberkante, damit das Messer sicher passt.

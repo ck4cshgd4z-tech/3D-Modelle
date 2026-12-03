@@ -1,91 +1,77 @@
-# Gravur-Jig für Opinel N°07 auf dem xTool F1 Ultra – Anleitung
+# Gravur-Jig für Opinel N°07 auf dem xTool F1 Ultra – Anleitung (v2)
 
-Halter für **3 geschlossene Opinel N°07** zur Gravur der Griffseite: einlegen, lasern, rausnehmen.
-Jedes Messer liegt reproduzierbar an derselben Stelle, das Gravurlayout muss nur einmal
-ausgerichtet werden.
+Halter für **3 geschlossene Opinel N°07**: einlegen, lasern, rausnehmen. Seit v2 liegt jedes
+Messer in einem **Nest**, das die untere Griffhälfte nach deinen Messschieber-Werten nachformt
+(0,4 mm Luft). Der Klingenschlitz liegt dabei **waagerecht**, die Klinge parallel zur Auflage.
 
 ![Jig mit drei Messern](ausgabe/vorschau_3d_LogoUnten.png)
 
 ## So hält das Jig das Messer
 
-- **Rückenkante** (gerade Seite gegenüber dem Klingenschlitz) liegt an zwei Auflagepunkten einer
-  Anschlagleiste.
-- **Griffende** liegt am Endanschlag.
-- **Federzunge:** Sie sitzt auf der Schlitzseite genau zwischen den beiden Auflagepunkten und
-  drückt das Messer an die Leiste. Damit ist die Lage eindeutig, auch wenn Griffbreiten etwas
-  streuen. Die Zunge ist mitgedruckt und muss nicht montiert werden.
-- **Ring:** Er liegt über einem Freistich, damit nur das Holz aufliegt und das Messer nicht kippt.
-- **Griffmulden** in den Trennwänden erleichtern das Herausnehmen.
+- **Drehlage:** Das breite, flache Griffende (25,3 × 17,6 mm) passt nur waagerecht ins Nest.
+  Das Messer kann sich höchstens etwa 3° verdrehen (geprüft).
+- **Länge:** Die Taille bei 70 mm und das Griffende halten das Messer in Längsrichtung
+  (Spiel 0,2 mm).
+- **Quer:** Spiel ±0,4 mm.
+- **Einlegen:** Der Nestrand liegt 1 mm unter der Klingenebene, das Messer fällt senkrecht
+  hinein. Es gibt keine Federn und nichts klemmt.
+- **Herausnehmen:** Der Griff ragt etwa 9 mm über das Jig. Eine Fingermulde an der Schlitzseite
+  hilft beim Greifen.
 
 **Maße:**
-- Jig 111,4 × 121,8 × 15 mm, passt ins Arbeitsfeld des F1 Ultra (220 × 220 mm).
-- Die Griffoberseite liegt etwa **17,5–19,5 mm** über der Auflagefläche, dort fokussieren.
+- Jig 96,3 × 119,9 × 12 mm, passt mit viel Luft ins Arbeitsfeld des F1 Ultra.
+- Fokus: Die Griffoberseite liegt im Gravurfeld **21,4–22,6 mm** über der Unterseite des Jigs.
 
-## Welche Variante?
+## Varianten
 
-| Datei-Kürzel | Messer liegt … | graviert wird … |
+| Kürzel | Messer liegt … | graviert wird … |
 |---|---|---|
-| **LogoUnten** (Standard) | mit dem Opinel-Aufdruck nach unten | die freie Griffseite (so personalisiert auch Opinel selbst) |
+| **LogoUnten** (Standard) | mit dem Opinel-Aufdruck nach unten | die freie Griffseite |
 | LogoOben | mit dem Aufdruck nach oben | die Aufdruck-Seite |
 
-Beide Varianten sind gespiegelt, weil die gerade Rückenkante auf der jeweils anderen Seite liegt.
+Ein Probestück mit 1 Platz gibt es für beide Varianten.
 
 ## Dateien (`ausgabe/`)
 
 | Ordner | Inhalt |
 |---|---|
-| `3d-druck/` | `Opinel07_Jig_3x_LogoUnten.3mf`/`.stl` (3 Plätze), `…_1x_…_Probe` (1 Platz zum Testen), dazu die LogoOben-Varianten |
-| `laser/` | `…_Lage0_Grundplatte_1x.svg` und `…_Lage1-3_Rahmen_3x.svg` für Laserschnitt aus 3-mm-Platten (rot = schneiden, blau = gravieren) |
-| `xcs-vorlage/` | `Opinel07_Gravurvorlage_3x_….svg` mit Jig-Umriss, Taschen, Messerkontur, **Gravurfeldern 60 × 8 mm** und Passkreuzen |
+| `3d-druck/` | `Opinel07_Jig_3x_LogoUnten.3mf`/`.stl`, `…_1x_…_Probe`, dazu die LogoOben-Varianten |
+| `laser/` | `…_Lage1von4.svg` bis `…_Lage4von4.svg`: 4 Lagen aus 3-mm-Platten (rot = schneiden, blau = gravieren) |
+| `xcs-vorlage/` | Gravurvorlage mit Jig-Umriss, Nestern, Messerkontur, **Gravurfeldern 60 × 8 mm** und Passkreuzen |
 
 ## Variante A: 3D-Druck (Bambu Lab P2S), empfohlen
 
-- **Material:** PETG ist ideal für die Federzungen, PLA geht auch. Am Jig selbst wird nicht gelasert.
-- **Einstellungen:** 0,2 mm Schichthöhe, 3 Wände, 15–20 % Füllung, keine Stützen. Flach drucken,
-  so wie die Datei liegt.
-- **Nach dem Druck:** Prüfen, ob die Federzungen frei federn (leicht mit dem Finger drücken).
-  Falls eine an der Bodenplatte hängt, mit einem Cuttermesser vorsichtig freischneiden.
-- **Tipp:** Zuerst das **Probestück mit 1 Platz** drucken (etwa 40 × 122 mm) und mit einem Messer
-  testen.
+- **Material:** PLA oder PETG, 0,2 mm Schichthöhe, 3 Wände, 15 % Füllung.
+- **Stützen:** keine. Das Nest ist offen nach oben, es gibt keine Überhänge.
+- **Tipp:** Zuerst das **Probestück** drucken (36 × 120 mm, etwa 40 g). Wenn ein Messer zu stramm
+  sitzt, `--luft 0.5` verwenden, wenn es zu lose sitzt, `--luft 0.3` (siehe unten).
 
-## Variante B: Laserschnitt (ohne Federn)
+## Variante B: Laserschnitt
 
-1. Material: 3-mm-Sperrholz oder -Pappelholz (oder Acryl), 4 Zuschnitte, je etwa 112 × 122 mm.
-2. Schneiden: `Lage0_Grundplatte` **1×**, `Lage1-3_Rahmen` **3×**. Die blaue Gravur (Passkreuze,
-   Beschriftung) nur auf dem obersten Rahmen ausführen.
-3. Verkleben: Lagen mit Holzleim stapeln. Zwei Dübel Ø 3 mm (oder Zahnstocher) in die Löcher
-   stecken, damit alles fluchtet. Die gravierte Lage kommt nach oben.
-4. Diese Version hat **keine Federzunge**: Das Messer beim Einlegen kurz an Rückenleiste und
-   Endanschlag schieben.
+- 4 Lagen aus 3-mm-Sperrholz, jede Lage einmal schneiden.
+- Lage 1 ist die volle Grundplatte, Lage 4 trägt Passkreuze und Beschriftung.
+- In der Reihenfolge 1 → 4 verleimen. Zwei Dübel Ø 3 mm in den Löchern sorgen dafür, dass alles
+  fluchtet.
+- Die Lagen bilden die Mulde als Treppe nach. Das Messer liegt dann auf den Stufenkanten, sitzt
+  aber genauso fest.
 
 ## Arbeitsablauf am xTool F1 Ultra
 
-1. **Jig einmal fixieren:** mittig ins Arbeitsfeld legen und mit Malerkrepp oder doppelseitigem
-   Klebeband sichern, damit es sich zwischen den Durchgängen nicht verschiebt.
-2. **Vorlage laden:** `xcs-vorlage/Opinel07_Gravurvorlage_3x_LogoUnten.svg` in xTool Creative Space
-   importieren und im Kamerabild auf das Jig legen (blauer Umriss und Passkreuze). Mit der
-   Rahmen- bzw. Vorschaufunktion kontrollieren, dass die Kreuze auf den gravierten Kreuzen am Jig
-   sitzen.
-3. **Gestalten:** Text oder Logo in die **roten Gravurfelder** setzen. Alle Hilfslinien (blau,
-   grau, gestrichelt, rot) auf „nicht bearbeiten“ stellen oder löschen.
-4. **Fokus:** auf die Oberseite eines eingelegten Messergriffs fokussieren (etwa 18–19 mm).
-5. **Serie:** 3 Messer mit dem Logo nach unten einlegen (Ring zeigt nach oben, weg von der
-   Beschriftung des Jigs), gravieren, herausnehmen, die nächsten 3 einlegen.
+1. **Jig fixieren:** mittig ins Arbeitsfeld legen und mit Malerkrepp sichern.
+2. **Vorlage ausrichten:** die passende `xcs-vorlage/…svg` in xTool Creative Space importieren und
+   im Kamerabild über die Passkreuze ausrichten. Mit der Rahmenfunktion kontrollieren.
+3. **Gestalten:** Text oder Logo in die roten Gravurfelder setzen. Alle Hilfslinien auf „nicht
+   bearbeiten“ stellen oder löschen.
+4. **Fokus:** auf die Griffoberseite stellen, etwa 22 mm.
+5. **Serie:** einlegen (Ring zeigt weg von der Beschriftung des Jigs), gravieren, herausnehmen,
+   nächste 3 einlegen.
 
-Gravurparameter für Buchenholz (Diodenlaser) liefert die Materialbibliothek von xTool Creative
-Space. Am besten zuerst einen Testlauf mit dem Probestück machen.
+## Anpassen
 
-## Genauigkeit und Anpassung
+Die Messwerte stehen in `generator/messer.py`.
 
-Opinel veröffentlicht nur die Länge (10 cm geschlossen). Breiten, Dicke und Ring habe ich aus
-deinem Foto geschätzt, auf etwa ±1,5 mm genau. Das Jig ist so gebaut, dass das reicht: Die Lage
-bestimmen Rückenkante und Griffende, die Federzunge gleicht ±1,5 mm Griffbreite aus (geprüft).
-
-Für den letzten Feinschliff miss bitte ein Messer mit dem Messschieber:
-1. Gesamtlänge geschlossen (Ringvorderkante bis Griffende)
-2. Griffbreite an der breitesten Stelle am Griffende (Rücken bis Schlitzseite)
-3. Griffdicke (Seite zu Seite) an der dicksten Stelle
-4. Ringdurchmesser und Ringlänge
-
-Mit diesen Werten in `generator/messer.py` erzeugt `python3 generator/generate.py` alles neu.
-`python3 generator/check.py` prüft die Ausgaben.
+```bash
+python3 generator/generate.py --luft 0.3      # strammer
+python3 generator/generate.py --plaetze 4
+python3 generator/check.py
+```

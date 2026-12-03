@@ -9,7 +9,7 @@
 |---|---|---|
 | `leder-praegung-auto` (Muscle-Car-Patch) | 1.1.0 | fertig, alle Prüfungen bestanden, Druck-/Prägetest beim Nutzer offen |
 | `logo-anhaenger-popko` (Popko-Logo + PKD-Emblem) | 1.0.0 | fertig, alle Prüfungen bestanden, Druck-/Prägetest beim Nutzer offen |
-| `laser-jig-opinel-07` (Gravur-Jig für xTool F1 Ultra) | 1.0.0 | fertig, alle Prüfungen bestanden, Probedruck/Gravurtest beim Nutzer offen |
+| `laser-jig-opinel-07` (Gravur-Jig für xTool F1 Ultra) | 2.0.0 | Nest nach Messwerten, alle Prüfungen bestanden, Probedruck beim Nutzer offen |
 | `gemeinsam/` (Werkzeugbau-Bibliothek) | – | Prägeprojekte nutzen alles, das Jig nur `mesh.py`/Vorschau |
 
 ## gemeinsam/ – Werkzeugbau-Bibliothek (seit 15.11.2026)
@@ -45,7 +45,16 @@
   Die Patrize ist ein glattes Kissen. Je Form 1 Matrize und 3 Patrizen (1,2 / 1,6 / 2,0 mm).
 - Prüfungen: `generate.py` 28/28 (Logo) und 26/26 (Emblem), `check.py` 35/35 je Form.
 
-## laser-jig-opinel-07 – Gravur-Jig Opinel N°07 · Version 1.0.0 (01.12.2026)
+## laser-jig-opinel-07 – Gravur-Jig Opinel N°07 · Version 2.0.0 (03.12.2026)
+
+### v2
+- Messermodell aus Messschieber-Werten des Nutzers (Länge 100,1; Ring 15,3/16,7/16,3;
+  Breite/Höhe an 4 Stellen; Ende 25,3 breit; 45°-Fase; Schlitz 1,8).
+- Formschlüssiges Nest, Schlitz waagerecht. Spiel: längs 0,2 mm, quer ±0,4 mm, Drehung ≤ 3°.
+  Jig 96,3 × 119,9 × 12 mm, Fokus 21,4–22,6 mm.
+- Laserversion als 4 Lagen. Prüfungen: `generate.py` 32/32, `check.py` 31/31.
+
+### v1 (abgelöst)
 
 ### Umgesetzt
 - Messermodell aus dem Nutzerfoto: Länge 100 mm (Hersteller), Ring Ø 14,1 × 18,5 mm,
@@ -74,28 +83,16 @@
 - Schablonen für Rückenteil und Schlüssellasche; Goldakzente des Logos per Heißfolie.
 
 ## Übergabe
-- **Stand 01.12.2026:** Neues Projekt `laser-jig-opinel-07` v1.0.0 ist fertig, geprüft (36/36 und
-  27/27) und in `main`. `gemeinsam/werkzeugsatz.oblique_render` hat den optionalen Parameter
-  `colors` bekommen. Regressionstest: Auto-, Logo- und Emblem-Werkzeuge sind geometrisch identisch
-  (Raycast 0,0 mm, gleiche Volumina), alle Vorschauen pixelgleich, 23/23, 28/28 und 26/26
-  Prüfungen. Die Repo-Dateien dieser Projekte sind deshalb unverändert geblieben.
-- **Für den Nutzer:**
-  - **Opinel-Jig:** Probestück (1 Platz) drucken und testen. Dann mit dem Messschieber messen
-    (Länge, Griffbreite am Ende, Dicke, Ring) und die Werte zurückmelden. Anleitung:
-    `laser-jig-opinel-07/ANLEITUNG.md`.
-  - **Prägewerkzeuge:** Druck- und Prägetest stehen noch aus.
-  - **Übergabe-ZIPs:** `Opinel07_Gravur_Jig_v1.0.zip`, `Popko_Logo_Praegung_v1.0.zip`,
-    `Lederpraegung_MuscleCar_v1.1.zip`.
+- **Stand 03.12.2026:** Opinel-Jig v2.0.0 (Nest nach Messwerten) ist fertig, geprüft (32/32 und
+  31/31) und in `main`. `gemeinsam/` ist unverändert. Die anderen Projekte sind unverändert.
+- **Für den Nutzer:** Das Probestück `3d-druck/Opinel07_Jig_1x_LogoUnten_Probe` drucken und den
+  Sitz prüfen. Bei Bedarf mit `--luft` nachjustieren (ANLEITUNG). Die Prägewerkzeuge sind
+  weiterhin ungetestet.
 - **Für den nächsten Assistenten:**
   - Zuerst `CLAUDE.md` lesen, dann `git fetch` und `git pull`.
   - Druckdateien nur über die Generatoren erzeugen, danach das jeweilige `generator/check.py`
     ausführen. Beides muss mit Exit-Code 0 enden.
-  - Änderungen an `gemeinsam/` betreffen alle Projekte: neu erzeugen (am besten in einen
-    Testordner mit `--ausgabe`) und Geometrie und Vorschauen mit dem Repo-Stand vergleichen.
-  - Eine reine Neuerzeugung ändert die 3MF-Bytes (zufällige IDs), solche Dateien nicht unnötig
-    committen.
+  - Änderungen an `gemeinsam/` betreffen alle Projekte: neu erzeugen und vergleichen.
   - Nach jedem Arbeitsschritt diese Übergabe aktualisieren, committen und hochladen. Fertiges
     nach `main` (dauerhaft freigegeben).
-- **Umgebung:** Python 3.13, Pakete in `requirements.txt` (OpenCV mit contrib-Modulen,
-  svgelements, manifold3d). Laufzeit: Auto etwa 2 Minuten, Logo etwa 5 Minuten, Jig unter
-  1 Minute.
+- **Umgebung:** Python 3.13, `requirements.txt` (OpenCV contrib, svgelements, manifold3d).

@@ -7,7 +7,7 @@ und Anleitung.
 |---|---|---|
 | [leder-praegung-auto](leder-praegung-auto/ANLEITUNG.md) | Leder-Prägewerkzeug (Matrize und Patrize) für einen Muscle-Car-Schlüsselanhänger, abgeleitet aus einem Foto | Bambu Lab P2S |
 | [logo-anhaenger-popko](logo-anhaenger-popko/ANLEITUNG.md) | Popko-Design Logo als Prägewerkzeug: Gesamtlogo 60 × 30 mm und PKD-Emblem Ø 45 mm | Bambu Lab P2S |
-| [laser-jig-opinel-07](laser-jig-opinel-07/ANLEITUNG.md) | Gravur-Jig für 3 Opinel N°07: einlegen, lasern, rausnehmen (3D-Druck oder Laserschnitt, mit XCS-Vorlage) | xTool F1 Ultra, Bambu Lab P2S |
+| [laser-jig-opinel-07](laser-jig-opinel-07/ANLEITUNG.md) | Gravur-Jig für 3 Opinel N°07 mit passgenauem Nest (Messwerte), 3D-Druck oder Laserschnitt, mit XCS-Vorlage | xTool F1 Ultra, Bambu Lab P2S |
 
 ![Vorschau](leder-praegung-auto/ausgabe/vorschau_3d.png)
 

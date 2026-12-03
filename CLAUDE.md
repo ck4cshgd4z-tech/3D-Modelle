@@ -59,9 +59,10 @@ Dieses Repository wird abwechselnd von mehreren KI-Assistenten bearbeitet (Claud
 ## Projekt `laser-jig-opinel-07` (Gravur-Jig)
 - Prismatische Teile, darum CAD-Volumen mit `manifold3d` (`generator/jig.py`), kein Höhenfeld.
   Für Export und Netzbericht wird `gemeinsam/mesh.py` mitbenutzt.
-- Messermaße in `generator/messer.py` sind aus dem Foto geschätzt (±1,5 mm), nur die Länge
-  100 mm ist eine Herstellerangabe. Die Lage bestimmen Rückenkante (2 Auflagepunkte) und
-  Griffende, eine Federzunge gleicht die Breite aus. Toleranzprüfung ±1,5 mm muss bestehen.
+- Seit v2 sind die Messermaße in `generator/messer.py` Messschieber-Werte des Nutzers
+  (`quelle/massskizze_nutzer.jpg`). Das Jig ist ein formschlüssiges Nest (Unterhälfte + 0,4 mm
+  Luft), der Klingenschlitz liegt waagerecht. Prüfungen: keine Kollision, Längs-, Quer- und
+  Drehspiel, Fokusschwankung, Bodendicke.
 - Varianten `LogoUnten` (Standard: Gravur der freien Seite) und `LogoOben` (gespiegelt). 3D-Druck,
   Laserlagen und XCS-Vorlage teilen dieselben Koordinaten.
 
